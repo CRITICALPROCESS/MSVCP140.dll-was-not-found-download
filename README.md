@@ -1,87 +1,72 @@
-# 🧩 Fix MSVCP140.dll Missing Error – Full Auto-Fix Guide
+# 🧩 Fix: MSVCP140.dll Was Not Found – Download EXE Tool
 
-This repository provides a full solution for fixing the common **MSVCP140.dll is missing** error in Windows. It includes an auto-repair PowerShell script and direct links to official Microsoft installers.
+This repository provides a simple and safe solution to fix the **“MSVCP140.dll is missing”** error on Windows 10 and 11.
 
-> ✅ **SEO Keywords**: MSVCP140.dll missing, fix MSVCP140.dll, Visual C++ Redistributable error, DLL not found Windows, MSVCP140.dll fix download
-
----
-
-## ❓ What Is MSVCP140.dll?
-
-`MSVCP140.dll` is part of the **Microsoft Visual C++ Redistributable** package. It is required by many popular apps and games:
-
-- Steam games
-- Adobe products
-- Zoom, Discord
-- Python tools and more
+> ✅ Keywords: MSVCP140.dll was not found, fix MSVCP140.dll, Visual C++ Redistributable, DLL missing, download fix, Windows error
 
 ---
 
-## ⚠️ Common Error Messages
+## ❗ Error Example
+
+If you're seeing an error like:
 
 ```
 The program can't start because MSVCP140.dll is missing from your computer.
 Try reinstalling the program to fix this problem.
 ```
 
-or
-
-```
-MSVCP140.dll not found
-```
+You're in the right place.
 
 ---
 
-## 🛠️ How to Fix the Error
+## ✅ Quick Fix: Download the EXE Tool
 
-### ✅ Option 1: Use Our Auto-Fix Script
+We created a safe PowerShell-based `.exe` tool that:
 
-We provide a PowerShell script that:
-
-- Checks if MSVCP140.dll is missing
-- Downloads the official Visual C++ Redistributable (x64 and x86)
-- Installs both versions silently
+- Checks if `MSVCP140.dll` is missing
+- Automatically downloads the official Visual C++ Redistributables (x64 & x86)
+- Installs them silently
 - Prompts you to reboot
 
-🔽 [Download Fix-MSVCP140.ps1](https://github.com/bootdevice/YOUR_REPO/releases/latest/download/Fix-MSVCP140.ps1)
+📥 [**Download Fix-MSVCP140.exe**](https://github.com/CRITICALPROCESS/MSVCP140.dll-was-not-found-download/releases/latest/download/Fix-MSVCP140.exe)
 
-```powershell
-Set-ExecutionPolicy Bypass -Scope Process -Force
-.\Fix-MSVCP140.ps1
-```
-
-![Downloads](https://img.shields.io/github/downloads/bootdevice/YOUR_REPO/Fix-MSVCP140.ps1/total?label=script%20downloads)
+> This is a compiled PowerShell script. You can [view the source](./Fix-MSVCP140.ps1) to verify its safety.
 
 ---
 
-### ✅ Option 2: Manually Install Visual C++ Redistributable
+## 🛠 Manual Installation (Alternative)
 
-Download and install **both x64 and x86** versions:
+If you prefer to install manually, download the official packages:
 
-- [vc_redist.x64.exe](https://github.com/bootdevice/YOUR_REPO/releases/latest/download/vc_redist.x64.exe)
-- [vc_redist.x86.exe](https://github.com/bootdevice/YOUR_REPO/releases/latest/download/vc_redist.x86.exe)
+- [vc_redist.x64.exe (64-bit)](https://aka.ms/vs/17/release/vc_redist.x64.exe)
+- [vc_redist.x86.exe (32-bit)](https://aka.ms/vs/17/release/vc_redist.x86.exe)
 
-> These are official Microsoft redistributables. We provide them here for convenience.
+Run both installers, then reboot your PC.
 
 ---
 
 ## 📦 Repository Contents
 
-- `Fix-MSVCP140.ps1` – PowerShell script for automatic repair
-- `vc_redist.x64.exe` – 64-bit installer
-- `vc_redist.x86.exe` – 32-bit installer
-- `README.md` – You're reading it!
+- `Fix-MSVCP140.exe` – One-click auto fix tool
+- `Fix-MSVCP140.ps1` – PowerShell source script (fully readable)
+- `README.md` – You are here
 
 ---
 
-## 💬 Feedback
+## 📊 Downloads
 
-If this fixed your issue, please ⭐ star this repo and share it to help others.
+![Downloads](https://img.shields.io/github/downloads/CRITICALPROCESS/MSVCP140.dll-was-not-found-download/Fix-MSVCP140.exe/total?label=exe%20downloads)
 
-Found a bug or have suggestions? Open an [Issue](https://github.com/bootdevice/YOUR_REPO/issues).
+---
+
+## ⭐ Support
+
+If this helped you, please **star the repository** and share it with others.
+
+Have questions or issues? Open an [issue here](https://github.com/CRITICALPROCESS/MSVCP140.dll-was-not-found-download/issues).
 
 ---
 
 ## 📎 Tags
 
-`#MSVCP140.dll` `#VisualCpp` `#DLLfix` `#WindowsError` `#MissingDLL` `#FixScript` `#Redistributable`
+`#MSVCP140.dll` `#DLLFix` `#MissingDLL` `#VisualCpp` `#Redistributable` `#FixEXE` `#Windows10` `#Windows11`
