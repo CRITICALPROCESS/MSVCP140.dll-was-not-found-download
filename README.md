@@ -2,7 +2,7 @@
 
 This repository provides a simple and safe solution to fix the **“MSVCP140.dll is missing”** error on Windows 10 and 11.
 
-> ✅ Keywords: MSVCP140.dll was not found, fix MSVCP140.dll, Visual C++ Redistributable, DLL missing, download fix, Windows error
+> ✅: MSVCP140.dll was not found, fix MSVCP140.dll, Visual C++ Redistributable, DLL missing, download fix, Windows error
 
 ---
 
